@@ -37,6 +37,10 @@ function updateSlide(transition = true) {
   track.style.transform = `translateX(-${counter * 100}%)`;
 }
 
+setInterval(() => {
+	 nextImage()
+}, 3000)
+
 function nextImage() {
   if (!total) return;
   counter++;
